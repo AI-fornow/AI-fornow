@@ -1,5 +1,7 @@
 <img src="./assets/night-desk.png" width="100%" alt="AI-fornow · 音乐、小说与日语。月光下，橘猫坐在书堆上看城市的灯火。">
 
+<p align="center">练耳，写小说，学日语。也给这三件事写代码。</p>
+
 <table>
   <tr>
     <td align="center" width="33%">
